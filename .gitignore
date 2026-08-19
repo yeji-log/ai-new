@@ -1,0 +1,27 @@
+# 교과서 PDF — 출판사 저작물이므로 저장소에 포함하지 않음
+*.pdf
+
+# 원본 수업 자료 (필요 시 아래 두 줄을 지우면 포함됩니다)
+1. 인공지능의 이해.pptx
+2. 인공지능과 학습.pptx
+
+# 파이썬
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 빌드 산출물 · 미리보기
+png/
+final/
+out.pptx
+smoke.pptx
+*.tmp
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Office 임시 파일
+~$*
