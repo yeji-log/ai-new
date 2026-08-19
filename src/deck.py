@@ -215,9 +215,12 @@ def head(slide, kicker, title, lead=None, dk=False, ts=27):
              color=C['mutedD'] if dk else C['body'], valign='t', ls=1.25)
 
 
+UNIT = 'Ⅰ. 인공지능의 이해'   # build 스크립트에서 단원명을 바꿔 쓴다
+
+
 def pnum(slide, n, dk=False):
     col = C['dim'] if dk else C['muted']
-    text(slide, 'Ⅰ. 인공지능의 이해', M, 6.92, 4, 0.3, size=9, color=col, valign='m')
+    text(slide, UNIT, M, 6.92, 4, 0.3, size=9, color=col, valign='m')
     text(slide, str(n), W - M - 1.2, 6.92, 1.2, 0.3, size=10.5, bold=True, color=col,
          font=FN, align='r', valign='m')
 
