@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Ⅱ단원 슬라이드 52~63 : 수행평가 — 티처블 머신으로 AI 만들기"""
+"""Ⅱ단원 슬라이드 53~64 : 수행평가 — 티처블 머신으로 AI 만들기"""
 import deck as D
 from deck import C, F, FN, M, CW, W
 
@@ -7,7 +7,7 @@ TM = 'https://teachablemachine.withgoogle.com/'
 
 
 def build(p):
-    # ── 52. 수행평가 표지 ──────────────────────
+    # ── 53. 수행평가 표지 ──────────────────────
     s = D.dark(p)
     D.text(s, 'PERFORMANCE TASK', M, 1.6, CW, 0.32, size=13, bold=True, color=C['lime'],
            valign='m', spc=1.2)
@@ -28,9 +28,9 @@ def build(p):
         D.text(s, sub, x + 0.32, 5.52, w - 0.64, 0.3, size=10, color=C['mutedD'], valign='m')
     D.text(s, '앞에서 배운 모델 구현 4단계를 그대로 따라간다  ·  문제 정의 → 데이터 수집 · 학습 → 테스트 → 오류 분석',
            M, 6.2, CW, 0.35, size=11, color=C['dim'], valign='m')
-    D.pnum(s, 52, True)
+    D.pnum(s, 53, True)
 
-    # ── 53. 사전 개념 ① ────────────────────────
+    # ── 54. 사전 개념 ① ────────────────────────
     s = D.light(p)
     D.head(s, '사전 개념 ①', '우리가 만들 AI의 정체 — 지도학습 중 “분류”',
            '수행평가에서 만드는 모델이 앞에서 배운 어느 자리에 놓이는지 먼저 확인하자.')
@@ -69,9 +69,9 @@ def build(p):
         if i < 2:
             D.text(s, '→', x + sw - 0.02, 5.2, 0.19, 1.15, size=15, bold=True,
                    color=C['muted'], font=FN, align='c', valign='m')
-    D.pnum(s, 53)
+    D.pnum(s, 54)
 
-    # ── 54. 사전 개념 ② GIGO ───────────────────
+    # ── 55. 사전 개념 ② GIGO ───────────────────
     s = D.light(p)
     D.head(s, '사전 개념 ②', 'GIGO — 쓰레기를 넣으면 쓰레기가 나온다',
            'Garbage In, Garbage Out.  인공지능의 성능은 알고리즘보다 데이터의 질이 결정한다.')
@@ -98,9 +98,9 @@ def build(p):
         D.text(s, d, x + 0.3, gy + 1.45, cw - 0.6, 0.8, size=10.5, color=C['body'], ls=1.3)
     D.text(s, '[발문]  “여러분이 모을 데이터 30장, 어디서 어떻게 찍을 계획인가요?”',
            M, 6.05, CW, 0.4, size=12, bold=True, color=C['limeDeep'], valign='m')
-    D.pnum(s, 54)
+    D.pnum(s, 55)
 
-    # ── 55. 사전 개념 ③ 편향성 ─────────────────
+    # ── 56. 사전 개념 ③ 편향성 ─────────────────
     s = D.light(p)
     D.head(s, '사전 개념 ③  ★ 보고서 필수', '인공지능의 착각 — 데이터 편향성(Bias)',
            '특정 한쪽으로 치우친 데이터만 학습해서, 조금만 다른 상황이 주어지면 AI가 엉뚱한 답을 내놓는 현상')
@@ -133,9 +133,9 @@ def build(p):
            color=C['limeDeep'], valign='m')
     D.text(s, '4번 문항(오류 분석)에서 “왜 틀렸는가”를 설명할 때, 이 편향성 개념을 반드시 근거로 사용한다.',
            M + 2.25, 5.95, 9.45, 0.72, size=12, color=C['body'], valign='m')
-    D.pnum(s, 55)
+    D.pnum(s, 56)
 
-    # ── 56. 사전 개념 ④ 새로운 데이터 ──────────
+    # ── 57. 사전 개념 ④ 새로운 데이터 ──────────
     s = D.light(p)
     D.head(s, '사전 개념 ④', '왜 “새로운 데이터”로 테스트해야 할까?',
            '앞에서 배운 훈련 데이터와 테스트 데이터의 구분이, 수행평가에서 그대로 채점 기준이 된다.')
@@ -167,9 +167,9 @@ def build(p):
         D.text(s, t, x2 + 0.58, y, 3.7, 0.26, size=10, color=C['body'], valign='m')
     D.text(s, '이 네 가지를 지켰다는 증거(캡처)가 보고서 3번 문항의 채점 근거가 된다.',
            M, 6.1, CW, 0.4, size=12, bold=True, color=C['limeDeep'], valign='m')
-    D.pnum(s, 56)
+    D.pnum(s, 57)
 
-    # ── 57. MINI LAB 편향 체험 ─────────────────
+    # ── 58. MINI LAB 편향 체험 ─────────────────
     s = D.actbg(p)
     D.head(s, 'MINI LAB  ·  10분', '일부러 틀리게 만들어 보는 편향 체험',
            '티처블 머신으로 아주 단순한 모델을 함께 만들어 보며, 편향성을 직접 겪어 보자.')
@@ -201,9 +201,9 @@ def build(p):
     D.link_btn(s, M, 6.1, 5.95, '티처블 머신 열기', TM)
     D.text(s, '로그인 없이 사용할 수 있다.  결과 모델은 [모델 내보내기]로 공유 링크를 만든다.',
            M + 6.18, 6.1, 5.95, 0.44, size=10.5, color=C['body'], valign='m')
-    D.pnum(s, 57)
+    D.pnum(s, 58)
 
-    # ── 58. 수행평가 안내 ──────────────────────
+    # ── 59. 수행평가 안내 ──────────────────────
     s = D.actbg(p)
     D.head(s, 'PERFORMANCE TASK', '수행평가 안내 — 나만의 AI 만들기',
            '이미지 분류와 음성 분류 중 주제에 맞는 하나를 선택해 모델을 만들고, 검증한 뒤 보고서로 정리한다.')
@@ -239,9 +239,9 @@ def build(p):
                    color=C['muted'], font=FN, align='c', valign='m')
     D.text(s, '제출물  ·  보고서 파일 + 모델 공유 링크 (리로스쿨에 최종 제출)',
            M, 6.35, CW, 0.36, size=11.5, bold=True, color=C['limeDeep'], valign='m')
-    D.pnum(s, 58)
+    D.pnum(s, 59)
 
-    # ── 59. 티처블 머신 사용 가이드 ────────────
+    # ── 60. 티처블 머신 사용 가이드 ────────────
     s = D.light(p)
     D.head(s, 'HOW TO', '티처블 머신 사용 가이드',
            'teachablemachine.withgoogle.com  —  로그인 없이 사용 가능. 결과 모델은 [모델 내보내기]로 공유 링크를 만든다.')
@@ -269,9 +269,9 @@ def build(p):
     D.text(s, '[모델 내보내기] → “Tensorflow.js” 선택 → 아래쪽 [모델 업로드] 클릭 → 생성된 공유 링크를 복사해 보고서에 붙여넣는다.\n친구의 얼굴 · 목소리를 쓸 때는 반드시 동의를 받을 것.',
            M + 0.36, 5.6, 11.4, 0.5, size=11, color=C['white'], ls=1.35)
     D.link_btn(s, M, 6.35, 4.2, '티처블 머신 열기', TM)
-    D.pnum(s, 59)
+    D.pnum(s, 60)
 
-    # ── 60. 보고서 작성 문항 ───────────────────
+    # ── 61. 보고서 작성 문항 ───────────────────
     s = D.light(p)
     D.head(s, 'REPORT', '최종 보고서 작성 문항',
            '주제 · 학번 · 이름을 첫 줄에 기재한다. 네 문항은 모델 구현 4단계와 그대로 대응한다.')
@@ -306,9 +306,9 @@ def build(p):
     D.text(s, '제출물', M + 0.36, 6.05, 1.1, 0.68, size=11.5, bold=True, color=C['lime'], valign='m')
     D.text(s, '보고서 파일  +  모델 공유 링크  (리로스쿨에 최종 제출)     ※ 링크가 열리지 않으면 3번 문항은 0점 처리된다.',
            M + 1.55, 6.05, 10.15, 0.68, size=11.5, color=C['white'], valign='m')
-    D.pnum(s, 60)
+    D.pnum(s, 61)
 
-    # ── 61. 평가 기준 루브릭 ───────────────────
+    # ── 62. 평가 기준 루브릭 ───────────────────
     s = D.actbg(p)
     D.head(s, 'RUBRIC', '평가 기준 — 40점 (40% 반영)',
            '이미지 · 음성 인식 기반 AI 구현 프로젝트  ·  4개 영역 각 10점')
@@ -349,9 +349,9 @@ def build(p):
         D.text(s, pt, x, 5.95, sw, 0.4, size=16, bold=True,
                color=C['ink'] if fill == C['lime'] else C['limeDeep'], font=FN,
                align='c', valign='m')
-    D.pnum(s, 61)
+    D.pnum(s, 62)
 
-    # ── 62. 예시 보고서 ① 자세 알리미 ──────────
+    # ── 63. 예시 보고서 ① 자세 알리미 ──────────
     s = D.light(p)
     D.head(s, 'EXAMPLE ①  ·  이미지 인식', '예시 보고서 — 「자세 알리미」',
            '어떤 수준으로 써야 만점인지, 완성된 보고서로 확인해 보자.')
@@ -394,9 +394,9 @@ def build(p):
                color=C['lime'] if i == 2 else C['limeDeep'], valign='m')
         D.text(s, d, M + 2.0, y, 9.85, 0.52, size=10.5,
                color=C['white'] if i == 2 else C['body'], valign='m')
-    D.pnum(s, 62)
+    D.pnum(s, 63)
 
-    # ── 63. 예시 보고서 ② 교실 소음 경보기 ─────
+    # ── 64. 예시 보고서 ② 교실 소음 경보기 ─────
     s = D.light(p)
     D.head(s, 'EXAMPLE ②  ·  음성 인식', '예시 보고서 — 「교실 소음 경보기」',
            '음성 프로젝트는 어떤 식으로 쓰면 좋을까?')
@@ -439,4 +439,4 @@ def build(p):
                color=C['lime'] if i == 2 else C['limeDeep'], valign='m')
         D.text(s, d, M + 2.0, y, 9.85, 0.52, size=10.5,
                color=C['white'] if i == 2 else C['body'], valign='m')
-    D.pnum(s, 63)
+    D.pnum(s, 64)
